@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-931-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic9312",
+  "ontologySha256": "6466142865d3db7b82277e69d18a578fa0aa406ff25564903813741fd7c0911b",
+  "ontologyMetadataSha256": "293becc7bc2bb7cb00ea265a6103d2f391eecb257004491f63a645df274b4df9",
+  "sdkTreeSha256": "ddf1fe402b38ccd13e1761968770da80b91d6b0b8fd2b7bc789256834fb76e57",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "313de107e49509b60698c8b6a2a509596c01ef7509ce3945b9dc1d94ad2e2a2f"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "e3acbde07b5e52946472df9700f950979a3baa255d03164a7ccd9f53c641e2a4"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "3a16ff1d285780c80ee0c4cb82bcfbed9040d5f47fd0b104e04891de472f0886"
+    },
+    {
+      "path": "sdk/ontology/actions/fileDisciplinaryComplaint.ts",
+      "sha256": "0c4d999da35733ec4bd56ef5db3371b6c3afeb52b77b4f4077c70c452af609ff"
+    },
+    {
+      "path": "sdk/ontology/actions/finalizeMembershipAction.ts",
+      "sha256": "7f10b964453ccfd11df40f94daa3570469980d67f11dbe839f9dc1bd493999e9"
+    },
+    {
+      "path": "sdk/ontology/actions/runRegulatoryAssessment.ts",
+      "sha256": "d494e41a227c10baafb5cf7f2678731cd802d5e61b5416d7725a5395552f525e"
+    },
+    {
+      "path": "sdk/ontology/actions/sealAuditLedgerEntry.ts",
+      "sha256": "02d211dbb2e3e6712c0b5bf40f6abfcbef75fa1a30d0e79df6ae899ea6c61e9e"
+    },
+    {
+      "path": "sdk/ontology/actions/submitMemberEnrollment.ts",
+      "sha256": "4066ffc232c395d4b39328f7b4f3d2ff13a4a4d5a992dbec2ab530dd5d279911"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "2b0849a8856382fb57264895e8220540fbed44b5d8f02219c92b2da95dd88be1"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "d051edda347fc3f6303a830695f16faea86d917472be4ff27547ff98bc0f1ba5"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "e221d4b8d6788f79da2eb7ab03477c832967604b61cb14c72f8f67a3d6bf324d"
+    },
+    {
+      "path": "sdk/ontology/objects/DisciplinaryComplaint.ts",
+      "sha256": "46e876e16ab7c4b4fb36063b4ebc59109fc38345db52ec66488d46a9e8619d86"
+    },
+    {
+      "path": "sdk/ontology/objects/MemberEnrollment.ts",
+      "sha256": "801a3ab9bb7d909cc2e7d0ff07b4dd84f6309b27aeab2eff7e137c63132ee2f9"
+    },
+    {
+      "path": "sdk/ontology/objects/MembershipAction.ts",
+      "sha256": "b4a066f1373efca46c39c4c17e33fb3cf48bdc5253280823cbf19b8c01f11cdd"
+    },
+    {
+      "path": "sdk/ontology/objects/RegulatoryAssessment.ts",
+      "sha256": "e3b12ba601d513e745113bc94165dea34df66e8bae0a96bff512fef364551495"
+    },
+    {
+      "path": "sdk/ontology/objects/SportsClub.ts",
+      "sha256": "22676554ecc9ecc91b913cbcf0b921bb2f8f962a099c17093033b38fb5925b55"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
