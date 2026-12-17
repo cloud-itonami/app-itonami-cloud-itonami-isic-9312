@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { MemberEnrollment } from './MemberEnrollment.js';
+import type { Isic9312SchemeEntry } from './Isic9312SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,38 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace RegulatoryAssessment {
+export namespace Isic9312Receipt {
   export type PropertyKeys =
-    | 'assessmentDate'
-    | 'complianceScore'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'isCompliant'
-    | 'jurisdictionCode'
-    | 'regulatoryNotes'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly enrollment: $SingleLinkAccessor<MemberEnrollment>;
+    readonly schemeEntry: $SingleLinkAccessor<Isic9312SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'AssessmentDate'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly assessmentDate: $PropType['timestamp'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'ComplianceScore'
-     */
-    readonly complianceScore: $PropType['double'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -62,12 +58,6 @@ export namespace RegulatoryAssessment {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -80,21 +70,39 @@ export namespace RegulatoryAssessment {
     /**
      *   property status: active
      *
-     *   display name: 'IsCompliant'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly isCompliant: $PropType['boolean'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'JurisdictionCode'
+     *   display name: 'ReceiptId'
      */
-    readonly jurisdictionCode: $PropType['string'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'RegulatoryNotes'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly regulatoryNotes: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'RootCid'
+     */
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -107,38 +115,44 @@ export namespace RegulatoryAssessment {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<RegulatoryAssessment, RegulatoryAssessment.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic9312Receipt, Isic9312Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof RegulatoryAssessment.Props = keyof RegulatoryAssessment.Props,
-  > = $Osdk.Instance<RegulatoryAssessment, OPTIONS, K>;
+    K extends keyof Isic9312Receipt.Props = keyof Isic9312Receipt.Props,
+  > = $Osdk.Instance<Isic9312Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof RegulatoryAssessment.Props = keyof RegulatoryAssessment.Props,
+    K extends keyof Isic9312Receipt.Props = keyof Isic9312Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface RegulatoryAssessment extends $ObjectTypeDefinition {
+export interface Isic9312Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'RegulatoryAssessment';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic9312Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: RegulatoryAssessment.ObjectSet;
-    props: RegulatoryAssessment.Props;
-    linksType: RegulatoryAssessment.Links;
-    strictProps: RegulatoryAssessment.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'RegulatoryAssessment';
-    description: 'A per-jurisdiction membership-governance regulatory assessment evaluating whether an enrollment or action complies with local sports-club governance law.';
-    displayName: 'Jurisdictional Regulatory Assessment';
+    objectSet: Isic9312Receipt.ObjectSet;
+    props: Isic9312Receipt.Props;
+    linksType: Isic9312Receipt.Links;
+    strictProps: Isic9312Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isic9312Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISIC-9312.';
+    displayName: 'ISIC-9312 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,30 +160,24 @@ export interface RegulatoryAssessment extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      enrollment: $ObjectMetadata.Link<MemberEnrollment, false>;
+      schemeEntry: $ObjectMetadata.Link<Isic9312SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'AssessmentDate'
+       *   display name: 'CanonicalTargetId'
        */
-      assessmentDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'ComplianceScore'
-       */
-      complianceScore: $PropertyDef<'double', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -185,12 +193,6 @@ export interface RegulatoryAssessment extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -203,21 +205,39 @@ export interface RegulatoryAssessment extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'IsCompliant'
+       *   display name: 'OntologyVerificationState'
        */
-      isCompliant: $PropertyDef<'boolean', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'JurisdictionCode'
+       *   display name: 'ReceiptId'
        */
-      jurisdictionCode: $PropertyDef<'string', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RegulatoryNotes'
+       *   display name: 'RepositoryAnchorId'
        */
-      regulatoryNotes: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'RootCid'
+       */
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -230,22 +250,28 @@ export interface RegulatoryAssessment extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.RegulatoryAssessment';
+    rid: 'ri.Isic9312Receipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const RegulatoryAssessment = {
+export const Isic9312Receipt = {
   type: 'object',
-  apiName: 'RegulatoryAssessment',
+  apiName: 'Isic9312Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.RegulatoryAssessment',
+    rid: 'ri.Isic9312Receipt',
   },
-} satisfies RegulatoryAssessment & { internalDoNotUseMetadata: { rid: string } } as RegulatoryAssessment;
+} satisfies Isic9312Receipt & { internalDoNotUseMetadata: { rid: string } } as Isic9312Receipt;
